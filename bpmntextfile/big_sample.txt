@@ -1,0 +1,9 @@
+Alice lives in Delhi. Bob loves Alice. Bob works at Acme Corp. Acme Corp is located in Delhi.
+Charlie is friends with Bob. Charlie studies at Delhi University. Delhi University is in Delhi.
+Eve knows Alice. Eve works at DataWorks. DataWorks has offices in Mumbai and Delhi.
+Frank is the CEO of Acme Corp. Frank moved to Mumbai. Alice visited Mumbai last year.
+Grace joined DataWorks in 2020. Grace graduated from Delhi University.
+Heidi lives in Bangalore. Heidi is a manager at Acme Corp. Ivan moved to Bangalore in 2022.
+Judy is friends with Grace and Ivan. Judy works remotely for DataWorks from Kolkata.
+Kolkata is in India. Mumbai is in India. Delhi is in India. Bangalore is in India.
+Acme Corp acquired DataWorks in 2023.

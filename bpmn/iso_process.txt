@@ -1,0 +1,1 @@
+The employee fills out the purchase request form. The manager reviews the request. If approved, the purchasing department creates a purchase order. The supplier receives the order and delivers goods. The warehouse checks the goods and updates inventory. The finance department processes the invoice and makes payment.

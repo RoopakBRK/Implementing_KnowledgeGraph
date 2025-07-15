@@ -1,0 +1,10 @@
+Start Event: Purchase Request Submitted.
+Task: Employee fills out the purchase request form.
+Task: Manager reviews the purchase request.
+Gateway: Request Approved?
+Task: Purchasing department creates a purchase order.
+Task: Supplier receives the purchase order.
+Task: Supplier delivers the goods.
+Task: Warehouse checks and stores the goods.
+Task: Finance department processes the invoice.
+End Event: Payment completed.
